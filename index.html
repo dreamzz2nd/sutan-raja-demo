@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sutan Raja Guest House Cirebon — Comfortable Stay in Kesambi</title>
+  <meta name="description" content="Demo website booking langsung Sutan Raja Guest House Cirebon, Jl. Dr. Sudarsono No. 36, Kesambi, Kota Cirebon. Pesan kamar langsung tanpa potongan komisi OTA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Non-Closeable Demo Notice -->
+  <div class="demo-bar" id="demoBar">
+    <span><strong>Konsep Demo Website</strong> untuk Sutan Raja Guest House Cirebon — Foto, tipe kamar &amp; tarif bersifat ilustrasi.</span>
+  </div>
+
+  <!-- Minimal Floating Brand Header (no logo) -->
+  <header class="site-header" id="siteHeader">
+    <a href="#beranda" class="crest-brand" aria-label="Sutan Raja Guest House Cirebon">
+      <span class="crest-wordmark">SUTAN RAJA</span>
+      <span class="crest-sub">GUEST HOUSE CIREBON</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- FULL-BLEED HERO SLIDER -->
+    <section class="hero" id="beranda" aria-label="Sorotan Sutan Raja Guest House">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide is-active" style="background-image: url('assets/hero.jpg');" data-caption="SUTAN RAJA GUEST HOUSE" data-title="Refined Comfort"></div>
+        <div class="hero-slide" style="background-image: url('assets/room-deluxe.jpg');" data-caption="KESAMBI • KOTA CIREBON" data-title="Calm Business Stay"></div>
+        <div class="hero-slide" style="background-image: url('assets/cafe-courtyard.jpg');" data-caption="DIRECT BOOKING • NO OTA FEE" data-title="Warm Hospitality"></div>
+      </div>
+
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <button type="button" class="hero-arrow prev" id="heroPrev" aria-label="Slide sebelumnya"><span></span></button>
+      <button type="button" class="hero-arrow next" id="heroNext" aria-label="Slide berikutnya"><span></span></button>
+
+      <div class="hero-center">
+        <h1 class="hero-title" id="heroTitle">Refined<br />Comfort</h1>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="scroll-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <p class="hero-meta">
+          <strong id="heroCounter">1 / 3</strong>
+          <span class="sep"></span>
+          <span id="heroCaption">SUTAN RAJA GUEST HOUSE</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 2x2 FULL-BLEED EDITORIAL PHOTO GRID -->
+    <section class="mosaic-grid" id="kamar" aria-label="Pilihan Kamar &amp; Fasilitas">
+      <article class="mosaic-tile select-room" data-room="Superior Room" data-price="325000" tabindex="0" role="button" aria-label="Pilih Superior Room">
+        <div class="tile-bg" style="background-image: url('assets/room-deluxe.jpg'); background-position: 30% center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group">
+              <span class="tile-kicker">SUTAN RAJA</span>
+              <h2>SUPERIOR</h2>
+            </div>
+            <p class="tile-subtitle">Clean &amp; Calm<br />in Central Kesambi</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Kamar nyaman untuk perjalanan dinas maupun singgah singkat di pusat Kota Cirebon. Ilustrasi mulai Rp 325.000/malam.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="mosaic-tile select-room" data-room="Deluxe Room" data-price="425000" tabindex="0" role="button" aria-label="Pilih Deluxe Room">
+        <div class="tile-bg" style="background-image: url('assets/hero.jpg'); background-position: 60% center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group">
+              <span class="tile-kicker">SUTAN RAJA</span>
+              <h2>DELUXE</h2>
+            </div>
+            <p class="tile-subtitle">Spacious Rest<br />for Business &amp; Leisure</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Ruang lebih luas dengan fasilitas lengkap dan suasana tenang khas Sutan Raja. Ilustrasi mulai Rp 425.000/malam.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="mosaic-tile select-room" data-room="Family Room" data-price="575000" tabindex="0" role="button" aria-label="Pilih Family Room">
+        <div class="tile-bg" style="background-image: url('assets/room-deluxe.jpg'); background-position: 75% 70%;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group">
+              <span class="tile-kicker">SUTAN RAJA</span>
+              <h2>FAMILY</h2>
+            </div>
+            <p class="tile-subtitle">Warm Space<br />for Together Time</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Ideal untuk keluarga maupun rombongan acara di Cirebon dengan akses parkir memadai. Ilustrasi mulai Rp 575.000/malam.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="mosaic-tile scroll-to-section" data-target="lokasi" tabindex="0" role="button" aria-label="Lokasi Sutan Raja Guest House">
+        <div class="tile-bg" style="background-image: url('assets/cafe-courtyard.jpg'); background-position: center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group">
+              <span class="tile-kicker">KESAMBI</span>
+              <h2>FACILITIES</h2>
+            </div>
+            <p class="tile-subtitle">Parking, Calm<br />&amp; Strategic Access</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Berada di Jl. Dr. Sudarsono No. 36, Kesambi — lingkungan asri, parkir memadai, dan dekat area perkantoran Kota Cirebon.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- OBSIDIAN BLACK EDITORIAL STORY GALLERY -->
+    <section class="philosophy" id="suasana" aria-label="Tentang Sutan Raja Guest House">
+      <figure class="float-img f-top-left" data-speed="0.06"><img src="assets/hero.jpg" alt="Suasana Sutan Raja Guest House" loading="lazy" /></figure>
+      <figure class="float-img f-top-right" data-speed="-0.05"><img src="assets/cafe-courtyard.jpg" alt="Halaman tenang" loading="lazy" /></figure>
+      <figure class="float-img f-mid-left" data-speed="0.04"><img src="assets/room-deluxe.jpg" alt="Interior kamar rapi" loading="lazy" /></figure>
+      <figure class="float-img f-mid-right" data-speed="-0.06"><img src="assets/hero.jpg" alt="Cahaya sore properti" loading="lazy" style="object-position: 80% 70%;" /></figure>
+      <figure class="float-img f-bot-left" data-speed="0.05"><img src="assets/cafe-courtyard.jpg" alt="Sudut hijau asri" loading="lazy" style="object-position: left bottom;" /></figure>
+      <figure class="float-img f-bot-right" data-speed="-0.04"><img src="assets/room-deluxe.jpg" alt="Detail kamar nyaman" loading="lazy" style="object-position: right top;" /></figure>
+
+      <div class="philosophy-content">
+        <span class="dot-mark" aria-hidden="true"></span>
+        <p>Berlokasi di kawasan tenang Jl. Dr. Sudarsono, Kesambi,<br />Sutan Raja Guest House Cirebon menghadirkan kenyamanan berkelas.</p>
+        <p>Dengan fasilitas lengkap, area parkir memadai, dan pelayanan profesional,<br />penginapan ini menjadi pilihan tepat bagi tamu dinas, rombongan instansi,<br />maupun keluarga yang berkunjung ke Kota Cirebon.</p>
+        <p>Pesan langsung melalui website resmi untuk kemudahan reservasi<br />tanpa potongan komisi aplikasi pihak ketiga.</p>
+        <div class="dot-row" aria-hidden="true"><span></span><span></span></div>
+      </div>
+    </section>
+
+    <!-- DARK LUXURY DIRECT BOOKING SECTION -->
+    <section class="booking-section" id="reservasi">
+      <div class="container">
+        <div class="section-head center">
+          <span class="kicker">Direct Reservation</span>
+          <h2>Pesan Langsung Tanpa Komisi</h2>
+          <p>Isi rencana menginap Anda. Ringkasan otomatis akan siap dikirim ke WhatsApp / front office Sutan Raja Guest House.</p>
+        </div>
+
+        <div class="booking-shell">
+          <div class="booking-summary">
+            <span class="summary-kicker">Ringkasan Estimasi</span>
+            <div class="summary-row"><span>Tipe Kamar</span><strong id="sumRoom">Deluxe Room</strong></div>
+            <div class="summary-row"><span>Durasi Menginap</span><strong id="sumNights">1 malam</strong></div>
+            <div class="summary-row"><span>Jumlah Kamar</span><strong id="sumRooms">1 kamar</strong></div>
+            <div class="summary-divider"></div>
+            <div class="summary-row total"><span>Estimasi Total</span><strong id="sumTotal">Rp 425.000</strong></div>
+            <p class="saving-hint" id="sumSaving">Estimasi hemat ±Rp 75.000 dibanding tarif OTA (ilustrasi 15%)</p>
+            <p class="demo-disclaimer">*Daftar kamar, foto, tarif &amp; nomor WA reservasi bersifat ilustrasi dan siap disesuaikan dengan data asli.</p>
+          </div>
+
+          <form class="booking-form" id="bookingForm">
+            <div class="form-row">
+              <label>Tipe Kamar
+                <select id="roomSelect" name="room">
+                  <option value="Superior Room" data-price="325000">Superior Room — Rp 325.000/malam</option>
+                  <option value="Deluxe Room" data-price="425000" selected>Deluxe Room — Rp 425.000/malam</option>
+                  <option value="Family Room" data-price="575000">Family Room — Rp 575.000/malam</option>
+                </select>
+              </label>
+            </div>
+            <div class="form-row two">
+              <label>Check-in <input type="date" id="checkIn" name="checkIn" required /></label>
+              <label>Check-out <input type="date" id="checkOut" name="checkOut" required /></label>
+            </div>
+            <div class="form-row two">
+              <label>Jumlah Kamar <input type="number" id="roomCount" name="roomCount" min="1" max="15" value="1" required /></label>
+              <label>Jumlah Tamu <input type="number" id="guestCount" name="guestCount" min="1" max="30" value="2" required /></label>
+            </div>
+            <div class="form-row">
+              <label>Nama Lengkap <input type="text" id="guestName" name="guestName" placeholder="Contoh: Hendra Pratama" required /></label>
+            </div>
+            <div class="form-row">
+              <label>Catatan Tambahan (Opsional) <textarea id="notes" name="notes" rows="2" placeholder="Contoh: Kebutuhan invoice kantor / check-in malam..."></textarea></label>
+            </div>
+            <button type="submit" class="btn-luxury">Kirim Reservasi ke WhatsApp</button>
+            <p class="form-footnote">Telepon front office: <strong>(0231) 233550</strong></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="location-section" id="lokasi">
+      <div class="container location-grid">
+        <div class="location-info">
+          <span class="kicker">Location &amp; Contact</span>
+          <h2>Kesambi, Cirebon</h2>
+          <p class="addr">Jl. Dr. Sudarsono No. 36, Kesambi, Kec. Kesambi, Kota Cirebon, Jawa Barat 45134</p>
+          <div class="contact-links">
+            <a href="tel:+62231233550">
+              <small>Telepon Front Office</small>
+              <strong>(0231) 233550</strong>
+            </a>
+          </div>
+          <a href="https://maps.google.com/?q=Jl.+Dr.+Sudarsono+No.36,+Kesambi,+Kota+Cirebon" target="_blank" rel="noopener" class="btn-outline-lux">Buka di Google Maps</a>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            title="Peta Lokasi Sutan Raja Guest House Cirebon"
+            src="https://www.google.com/maps?q=Jl.+Dr.+Sudarsono+No.36,+Kesambi,+Kota+Cirebon&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-crest">
+      <span class="crest-wordmark">SUTAN RAJA</span>
+      <span class="crest-sub">GUEST HOUSE CIREBON</span>
+    </div>
+    <nav class="footer-nav" aria-label="Navigasi footer">
+      <a href="#beranda">Beranda</a>
+      <a href="#kamar">Kamar</a>
+      <a href="#suasana">Suasana</a>
+      <a href="#reservasi">Reservasi</a>
+      <a href="#lokasi">Lokasi</a>
+    </nav>
+    <p class="footer-copy">&copy; 2026 Sutan Raja Guest House Cirebon</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
